@@ -1,0 +1,51 @@
+/* FORMATO CLASSICO
+
+
+button{
+
+color: brown;
+    border: 1px solid seagreen;
+    background-color: black;
+    transition: all 0.3s linear;
+
+}
+
+
+    button:hover{
+
+         background-color: black;
+        color: aliceblue;
+         transform: scale(1.1);
+        cursor: pointer;
+    }
+
+*/
+
+
+/*MODELO ATUAL*/
+
+button{
+
+    color: brown;
+    border: 2px solid green;
+    background-color: white;
+    transition: all 0.3s linear;
+
+
+/* HOVER: mudar estilo quando passa com o mouse por cima  */
+    &:hover{
+
+         background-color: black;
+        color: aliceblue;
+         transform: scale(1.1);
+        cursor: pointer;
+    }
+
+/* ACTIVE: usa para quando você precionar ele ativa algo*/
+    &:active{
+
+        background-color: red;
+        transform: translateY(10px);
+    }
+
+}

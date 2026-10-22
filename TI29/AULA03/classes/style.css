@@ -1,0 +1,33 @@
+
+
+/*Type String, Chave nome*/
+/* CHAVE : VALOR*/
+
+
+h1 {
+    color: blue;
+}
+
+
+h2, h1 {
+
+   background-color: burlywood;
+
+}
+
+.botao{
+
+    background-color: aquamarine;
+}
+
+.perigo{
+
+    color: brown;
+}
+
+.confianca{
+
+    color: aqua;
+}
+
+

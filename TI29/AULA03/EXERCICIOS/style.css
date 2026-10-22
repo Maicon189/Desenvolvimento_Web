@@ -1,0 +1,21 @@
+.imagem_circular {
+  clip-path: circle();
+  height: 300px;
+}
+
+div {
+  display: flex;
+  justify-content: center;
+}
+
+blockquote{
+
+    text-align: center;
+    font-size: 50px;
+    color: grey;
+}
+
+span{
+
+    color: red;
+} 
