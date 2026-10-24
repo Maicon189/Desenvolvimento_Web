@@ -1,0 +1,70 @@
+
+/* Configurações globais e fonte */
+html, body { 
+    height: 100%; 
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0; /* Fundo suave apenas para destaque */
+    font-family: 'Georgia', serif; /* Fonte serifada similar à imagem */
+}
+
+
+.card { 
+    background-color: #a9a587; 
+    border: 15px solid white; 
+    padding: 30px; 
+    border-radius: 10px; 
+    max-width: 800px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+
+.icone {
+    color: #800080; /* Roxo */
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+.texto {
+    color: #1a1a1a; /* Preto quase puro */
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.4;
+    margin: 0 0 25px 0;
+}
+
+/* Container das Tags */
+.tags {
+    display: flex;
+    gap: 10px; /* Espaço entre os botões */
+}
+
+/* Estilo Base das Tags */
+.tag {
+    font-family: Arial, sans-serif; /* Tags usam fonte sem serifa */
+    font-size: 14px;
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 20px; /* Deixa os cantos arredondados (pílula) */
+    display: inline-block;
+}
+
+/* Cores específicas de cada tag */
+.tag-trabalho {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.tag-casa {
+    background-color: #ffc0cb; /* Rosa claro */
+    color: #000000;
+}
+
+.tag-ferias {
+    background-color: #ffa500; /* Laranja */
+    color: #000000;
+}
