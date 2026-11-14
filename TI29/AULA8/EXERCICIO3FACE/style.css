@@ -1,0 +1,73 @@
+:root {
+  --fundo: #242526;
+  --botao: #3a3b3c;
+  --vermelho: #e41e3f;
+  --branco: #e4e6eb;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  background-color: var(--fundo);
+}
+
+h1 {
+  margin: 0;
+  color: var(--branco);
+}
+
+.esquerda,
+.direita {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Botão redondo: position relative para posicionar badge e seta */
+.botao {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--botao);
+  color: var(--branco);
+}
+
+/* Badge de notificações */
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  background-color: var(--vermelho);
+  color: white;
+  font-size: 12px;
+}
+
+/* Imagem circular */
+.botao img {
+  height: 40px;
+  clip-path: circle();
+}
+
+/* Seta do dropdown */
+.seta {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  padding: 3px;
+  border-radius: 50%;
+  background-color: var(--botao);
+  font-size: 8px;
+}

@@ -1,0 +1,118 @@
+:root {
+  --escura: #3b4a54;
+  --verde: #00a884;
+  --azul: #53bdeb;
+  --hover: rgba(255, 255, 255, 0.2);
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  font-family: "Times New Roman", serif;
+}
+
+.chat {
+  width: 500px;
+  height: 520px;
+  padding: 10px 15px;
+  background-color: black;
+  color: white;
+  border-radius: 6px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  margin-bottom: 20px;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+/* ---------- Mensagens ---------- */
+.mensagem {
+  position: relative;            /* referência para check, seta e dropdown */
+  width: fit-content;
+  max-width: 70%;
+  margin-bottom: 6px;
+  padding: 12px 40px 12px 14px;
+  border-radius: 12px;
+}
+
+/* Posição: recebida na esquerda, enviada na direita */
+.recebida {
+  background-color: var(--escura);
+}
+
+.enviada {
+  margin-left: auto;
+  background-color: var(--verde);
+}
+
+/* ---------- Double check ---------- */
+.check {
+  position: absolute;
+  right: 12px;
+  bottom: 8px;
+  font-size: 11px;
+}
+
+.visualizado {
+  color: var(--azul);
+}
+
+/* ---------- Seta e dropdown ---------- */
+.seta {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  padding: 4px;
+  border-radius: 50%;
+  font-size: 11px;
+  display: none;                 /* escondida até passar o mouse na mensagem */
+}
+
+.mensagem:hover .seta {
+  display: block;
+}
+
+.dropdown {
+  position: absolute;
+  top: 30px;
+  right: 0;
+  display: none;
+  margin: 0;
+  padding: 5px 0;
+  list-style: none;
+  background-color: #233138;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  z-index: 1;
+}
+
+.dropdown li {
+  padding: 8px 20px;
+}
+
+/* Abre o dropdown quando passa o mouse na seta ou na própria lista */
+.seta:hover + .dropdown,
+.dropdown:hover {
+  display: block;
+}
+
+/* ---------- Efeito de hover (ícones e itens do dropdown) ---------- */
+.seta:hover,
+.opcoes:hover,
+.dropdown li:hover {
+  background-color: var(--hover);
+  cursor: pointer;
+}
+
+.opcoes {
+  padding: 10px 14px;
+  border-radius: 50%;
+}
