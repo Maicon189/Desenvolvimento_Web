@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a1a;
+  font-family: "Times New Roman", serif;
+}
+
+.container {
+  width: 700px;
+  background-color: white;
+  margin: 20px auto;
+  padding: 40px;
+}
+
+/* logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.logo i {
+  color: red;
+  font-size: 40px;
+}
+
+/* área do vídeo */
+.video {
+  position: relative;
+  width: 600px;
+  height: 250px;
+  background-color: black;
+  border-bottom: 4px solid red;
+  overflow: hidden;
+}
+
+/* os ícones começam escondidos */
+.topo,
+.centro,
+.baixo {
+  display: none;
+  position: absolute;
+  color: white;
+  font-size: 22px;
+}
+
+/* quando passa o mouse no vídeo, eles aparecem */
+.video:hover .topo,
+.video:hover .centro,
+.video:hover .baixo {
+  display: flex;
+  gap: 5px;
+}
+
+.topo {
+  top: 15px;
+  right: 15px;
+}
+
+.centro {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 30px;
+  gap: 10px;
+}
+
+.baixo {
+  bottom: 15px;
+  right: 15px;
+}
+
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 600px;
+  margin-top: 15px;
+}
+
+.info button {
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+
+.video i {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+
+.video i:hover {
+  background-color: rgba(128, 128, 128, 0.7);
+}
+
+.info button:hover {
+  background-color: #444;
+}
