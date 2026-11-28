@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: "Times New Roman", serif;
+}
+
+
+.chat {
+  width: 706px;
+  margin: 20px auto;
+  padding-top: 20px;
+}
+
+/* ---------- topo ---------- */
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.topo h1 {
+  font-size: 36px;
+}
+
+.botoes {
+  display: flex;
+  gap: 5px;
+}
+
+.botoes button {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.video {
+  background-color: black;
+  border: 1px solid white;
+}
+
+.opcoes {
+  background-color: black;
+  border: 1px solid white;
+}
+
+/* sombra cinza ao passar o mouse */
+.video:hover {
+  background-color: #666;
+}
+
+.opcoes:hover {
+  background-color: #888;
+}
+
+/* ---------- mensagens ---------- */
+.mensagem {
+  position: relative;        /* referência para a foto */
+  margin-bottom: 30px;
+}
+
+.nome {
+  height: 20px;
+  line-height: 20px;
+  font-size: 16px;
+}
+
+/* foto redonda ao lado do balão */
+.foto {
+  position: absolute;
+  top: 20px;
+  left: -36px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  z-index: 1;          /* foto fica na frente do balão */
+}
+
+/* balão cinza */
+.balao {
+  position: relative;        /* referência para as reações */
+  background-color: #666;
+  border-radius: 5px;
+  padding: 12px 12px 24px 34px;
+  font-size: 18px;
+}
+
+/* reações no canto inferior do balão */
+.reacoes {
+  position: absolute;
+  left: 34px;
+  bottom: -14px;
+  display: flex;
+  gap: 6px;
+}
+
+.reacao {
+  background-color: black;
+  border: 1px solid #888;
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: 14px;
+}
+
+.amarelo {
+  color: #e6e600;
+}
+
+.verde {
+  color: #99ff33;
+}
